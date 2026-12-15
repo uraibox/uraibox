@@ -30,7 +30,7 @@ So we built the missing piece: **one studio in the browser that talks to any AI 
 
 ## What's inside
 
-| | |
+| Tool | What it does |
 |---|---|
 | 💬 **Chat** | Clean Markdown answers, math (KaTeX), Excel & SQL helpers, file attachments, image generation |
 | 🎬 **Video** | Describe it → get an MP4. Text-and-motion videos rendered in the browser, or cinematic clips through video APIs, with music, narration, your own assets and logo |
