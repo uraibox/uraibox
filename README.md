@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-wordmark-dark.svg">
-    <img src="assets/logo-wordmark.svg" alt="RStudio" width="440">
+    <img src="assets/logo-wordmark.svg" alt="RStudio" width="520">
   </picture>
 </p>
 
