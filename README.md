@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-    <img src="assets/wordmark.svg" alt="RStudio" width="520">
+    <img src="assets/wordmark.svg" alt="UR AI BOX" width="520">
   </picture>
 </p>
 
 <p align="center">
-  <b>One AI studio. Any AI platform. Your keys, your data.</b><br>
-  <a href="https://github.com/RStudio-AI/rstudio">Repository</a> ·
-  <a href="https://github.com/RStudio-AI/rstudio/blob/main/docs/en/USER-GUIDE.md">User guide</a> ·
-  <a href="https://github.com/RStudio-AI/rstudio/blob/main/docs/en/DEPLOY.md">Self-host</a> ·
+  <b>Your AI, all in one box.</b><br>One studio for any AI platform — your keys, your data.<br>
+  <a href="https://github.com/RStudio-AI/ur-ai-box">Repository</a> ·
+  <a href="https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/en/USER-GUIDE.md">User guide</a> ·
+  <a href="https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/en/DEPLOY.md">Self-host</a> ·
   <a href="#-bahasa-indonesia">Bahasa Indonesia</a>
 </p>
 
@@ -24,7 +24,7 @@ Every good AI tool lives inside its own paid container. One subscription for cha
 So we built the missing piece: **one studio in the browser that talks to any AI platform through its API.**
 
 - 🔑 **Bring your own key.** OpenAI, Google Gemini, Anthropic Claude, OpenRouter, Groq, DeepSeek, Mistral, local models through Ollama or LM Studio, or any OpenAI-compatible gateway. Mix them freely.
-- 💸 **Pay per use, not per seat.** No subscription in between. Your cost is whatever the platform charges for the tokens you use — and RStudio shows you a running estimate.
+- 💸 **Pay per use, not per seat.** No subscription in between. Your cost is whatever the platform charges for the tokens you use — and UR AI BOX shows you a running estimate.
 - 🏠 **Your data stays with you.** Chats, decks, videos and assets are stored in your own browser. Nothing is uploaded to us; there is no "us" server at all.
 - 📄 **One file, no install.** The whole app is a single `index.html`. Open it, or host it on your own VPS in one command.
 
@@ -45,13 +45,13 @@ So we built the missing piece: **one studio in the browser that talks to any AI 
 | Video files & uploaded assets | Your browser (`IndexedDB`) |
 | Your prompts | Sent **directly** from your browser to the AI platform you chose — never through a middleman |
 
-The server that hosts RStudio only delivers one static file. It never sees your keys or your content.
+The server that hosts UR AI BOX only delivers one static file. It never sees your keys or your content.
 
 ## Get started
 
 ```bash
-git clone https://github.com/RStudio-AI/rstudio.git
-cd rstudio/deploy && docker compose up -d   # → http://your-server:8080
+git clone https://github.com/RStudio-AI/ur-ai-box.git
+cd ur-ai-box/deploy && docker compose up -d   # → http://your-server:8080
 ```
 
 Or just download `index.html` and open it in Chrome, Edge or Brave.
@@ -60,7 +60,7 @@ Or just download `index.html` and open it in Chrome, Edge or Brave.
 
 ## 🇮🇩 Bahasa Indonesia
 
-### Kenapa RStudio dibuat
+### Kenapa UR AI BOX dibuat
 
 Berawal dari keresahan kecil: setiap alat AI yang bagus hidup di "kontainer" berbayarnya sendiri. Langganan untuk chat, langganan lain untuk gambar, video, dan slide — tagihan bulanan masing-masing, terkunci di satu penyedia, dan pekerjaanmu tersimpan di server orang lain. Padahal model yang sama tersedia lewat **API**, dibayar sesuai pemakaian, dari banyak platform sekaligus.
 
@@ -73,10 +73,7 @@ Jadi kami membuat bagian yang hilang: **satu studio di browser yang terhubung ke
 
 ### Di mana data tersimpan?
 
-Semua di **browser pengguna**: pengaturan & API key serta riwayat di `localStorage`, file video & asset di `IndexedDB`. Permintaan AI dikirim langsung dari browser ke platform yang kamu pilih. Server yang meng-host RStudio hanya mengirim satu file statis.
+Semua di **browser pengguna**: pengaturan & API key serta riwayat di `localStorage`, file video & asset di `IndexedDB`. Permintaan AI dikirim langsung dari browser ke platform yang kamu pilih. Server yang meng-host UR AI BOX hanya mengirim satu file statis.
 
-[Repositori](https://github.com/RStudio-AI/rstudio) · [Panduan pengguna](https://github.com/RStudio-AI/rstudio/blob/main/docs/PANDUAN-PENGGUNA.md) · [Pasang di VPS](https://github.com/RStudio-AI/rstudio/blob/main/docs/DEPLOY-VPS.md)
+[Repositori](https://github.com/RStudio-AI/ur-ai-box) · [Panduan pengguna](https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/PANDUAN-PENGGUNA.md) · [Pasang di VPS](https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/DEPLOY-VPS.md)
 
----
-
-<sub>Independent project. Not affiliated with Posit PBC or the RStudio IDE for the R language.</sub>
