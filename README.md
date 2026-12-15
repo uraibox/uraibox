@@ -7,9 +7,9 @@
 
 <p align="center">
   <b>Your AI, all in one box.</b><br>One studio for any AI platform — your keys, your data.<br>
-  <a href="https://github.com/RStudio-AI/ur-ai-box">Repository</a> ·
-  <a href="https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/en/USER-GUIDE.md">User guide</a> ·
-  <a href="https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/en/DEPLOY.md">Self-host</a> ·
+  <a href="https://github.com/uraibox/ur-ai-box">Repository</a> ·
+  <a href="https://github.com/uraibox/ur-ai-box/blob/main/docs/en/USER-GUIDE.md">User guide</a> ·
+  <a href="https://github.com/uraibox/ur-ai-box/blob/main/docs/en/DEPLOY.md">Self-host</a> ·
   <a href="#-bahasa-indonesia">Bahasa Indonesia</a>
 </p>
 
@@ -50,7 +50,7 @@ The server that hosts UR AI BOX only delivers one static file. It never sees you
 ## Get started
 
 ```bash
-git clone https://github.com/RStudio-AI/ur-ai-box.git
+git clone https://github.com/uraibox/ur-ai-box.git
 cd ur-ai-box/deploy && docker compose up -d   # → http://your-server:8080
 ```
 
@@ -75,5 +75,5 @@ Jadi kami membuat bagian yang hilang: **satu studio di browser yang terhubung ke
 
 Semua di **browser pengguna**: pengaturan & API key serta riwayat di `localStorage`, file video & asset di `IndexedDB`. Permintaan AI dikirim langsung dari browser ke platform yang kamu pilih. Server yang meng-host UR AI BOX hanya mengirim satu file statis.
 
-[Repositori](https://github.com/RStudio-AI/ur-ai-box) · [Panduan pengguna](https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/PANDUAN-PENGGUNA.md) · [Pasang di VPS](https://github.com/RStudio-AI/ur-ai-box/blob/main/docs/DEPLOY-VPS.md)
+[Repositori](https://github.com/uraibox/ur-ai-box) · [Panduan pengguna](https://github.com/uraibox/ur-ai-box/blob/main/docs/PANDUAN-PENGGUNA.md) · [Pasang di VPS](https://github.com/uraibox/ur-ai-box/blob/main/docs/DEPLOY-VPS.md)
 
